@@ -1,0 +1,156 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "Arriba",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-8, 15, -8],
+							"size": [16, 1, 30],
+							"uv": {
+								"north": {"uv": [9, 2.5], "uv_size": [4, 0.25]},
+								"east": {"uv": [8.5, 2], "uv_size": [7.5, 0.25]},
+								"south": {"uv": [9, 2.75], "uv_size": [4, 0.25]},
+								"west": {"uv": [8.5, 2.25], "uv_size": [7.5, 0.25]},
+								"up": {"uv": [4, 7.5], "uv_size": [-4, -7.5]},
+								"down": {"uv": [8, 7.5], "uv_size": [-4, -7.5]}
+							}
+						}
+					]
+				},
+				{
+					"name": "costado 2",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-8, 0, 20],
+							"size": [16, 15, 2],
+							"uv": {
+								"north": {"uv": [0, 7.5], "uv_size": [4, 5]},
+								"east": {"uv": [8, 0], "uv_size": [0.5, 5]},
+								"south": {"uv": [0, 7.5], "uv_size": [4, 5]},
+								"west": {"uv": [8, 5], "uv_size": [0.5, 5]},
+								"up": {"uv": [12.5, 0.5], "uv_size": [-4, -0.5]},
+								"down": {"uv": [12.5, 1], "uv_size": [-4, -0.5]}
+							}
+						}
+					]
+				},
+				{
+					"name": "costado 1",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-8, 0, -8],
+							"size": [16, 15, 2],
+							"uv": {
+								"north": {"uv": [4, 7.5], "uv_size": [4, 3.75]},
+								"east": {"uv": [8.5, 2.5], "uv_size": [0.5, 3.75]},
+								"south": {"uv": [4, 7.5], "uv_size": [4, 3.75]},
+								"west": {"uv": [8.5, 6.25], "uv_size": [0.5, 3.75]},
+								"up": {"uv": [12.5, 1.5], "uv_size": [-4, -0.5]},
+								"down": {"uv": [12.5, 2], "uv_size": [-4, -0.5]}
+							}
+						}
+					]
+				},
+				{
+					"name": "vaso",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [3, 16, 16],
+							"size": [2, 2, 2],
+							"pivot": [4, 16, 17],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [9, 3], "uv_size": [0.5, 0.5]},
+								"east": {"uv": [9, 3.5], "uv_size": [0.5, 0.5]},
+								"south": {"uv": [9, 3.5], "uv_size": [0.5, 0.5]},
+								"west": {"uv": [9, 3], "uv_size": [0.5, 0.5]},
+								"up": {"uv": [9.5, 4], "uv_size": [-0.5, -0.5]},
+								"down": {"uv": [9.5, 4.5], "uv_size": [-0.5, -0.5]}
+							}
+						}
+					]
+				},
+				{
+					"name": "planta",
+					"pivot": [4, 16, 17],
+					"cubes": [
+						{
+							"origin": [4, 18, 16],
+							"size": [1, 4, 1],
+							"pivot": [4, 18, 16],
+							"rotation": [0, -47.5, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 4]},
+								"east": {"uv": [1, 0], "uv_size": [1, 4]},
+								"south": {"uv": [1, 0], "uv_size": [1, 4]},
+								"west": {"uv": [0, 0], "uv_size": [1, 4]},
+								"up": {"uv": [3, 1], "uv_size": [-1, -1]},
+								"down": {"uv": [3, 2], "uv_size": [-1, -1]}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.36328, 0.05859, 0.13672],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.17578, 0.31836, 0.12695],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 1.5, 0],
+					"scale": [0.48047, 0.22656, 0.19336],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.59766, 0.39063, 0.26172],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [1, 1.75, -1],
+					"scale": [0.37305, 0.32031, 0.28125],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [-172.43, 57.24, -166.27],
+					"translation": [0, 0, 0],
+					"scale": [0.61719, 0.33008, 0.25391],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": false
+				}
+			}
+		}
+	]
+}
