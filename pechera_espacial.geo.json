@@ -1,0 +1,134 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bb_main",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-7, 10, -8],
+							"size": [13, 18, 14],
+							"uv": {
+								"north": {"uv": [0, 4.5], "uv_size": [3.25, 4.5]},
+								"east": {"uv": [0, 0], "uv_size": [3.5, 4.5]},
+								"south": {"uv": [3.25, 4.5], "uv_size": [3.25, 4.5]},
+								"west": {"uv": [3.5, 0], "uv_size": [3.5, 4.5]},
+								"up": {"uv": [14.25, 9.25], "uv_size": [-3.25, -3.5]},
+								"down": {"uv": [14.25, 12.75], "uv_size": [-3.25, -3.5]}
+							}
+						},
+						{
+							"origin": [-15, 5.02327, -2.3555],
+							"size": [8, 23, 9],
+							"pivot": [-2, 13, 4],
+							"rotation": [20, 0, 0],
+							"uv": {
+								"north": {"uv": [2.25, 9], "uv_size": [2, 5.75]},
+								"east": {"uv": [6.5, 4.5], "uv_size": [2.25, 5.75]},
+								"south": {"uv": [4.25, 9], "uv_size": [2, 5.75]},
+								"west": {"uv": [8.75, 0], "uv_size": [2.25, 5.75]},
+								"up": {"uv": [10.25, 13.75], "uv_size": [-2, -2.25]},
+								"down": {"uv": [12.25, 15], "uv_size": [-2, -2.25]}
+							}
+						},
+						{
+							"origin": [6, 5.02327, -2.3555],
+							"size": [8, 23, 9],
+							"pivot": [23, 13, 4],
+							"rotation": [20, 0, 0],
+							"uv": {
+								"north": {"uv": [6.25, 10.25], "uv_size": [2, 5.75]},
+								"east": {"uv": [8.75, 5.75], "uv_size": [2.25, 5.75]},
+								"south": {"uv": [11, 0], "uv_size": [2, 5.75]},
+								"west": {"uv": [0, 9], "uv_size": [2.25, 5.75]},
+								"up": {"uv": [14.25, 15], "uv_size": [-2, -2.25]},
+								"down": {"uv": [15, 2.25], "uv_size": [-2, -2.25]}
+							}
+						},
+						{
+							"origin": [-4, 14, -12],
+							"size": [6, 12.37003, 4],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [6, 12]},
+								"east": {"uv": [6, 0], "uv_size": [4, 12]},
+								"south": {"uv": [0, 0], "uv_size": [6, 12]},
+								"west": {"uv": [10, 0], "uv_size": [4, 12]},
+								"up": {"uv": [6, 16], "uv_size": [-6, -4]},
+								"down": {"uv": [12, 16], "uv_size": [-6, -4]}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.15234, 0.125, 0.16211],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.11719, 0.05469, 0.16406],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.26758, 0.31641, 0.06836],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.50391, 0.39258, 0.10742],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.26953, 0.19922, 0.16602],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [24.25, 24.25, 0],
+					"translation": [0, -3.25, 0],
+					"scale": [0.34961, 0.4082, 0.35547],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": false
+				},
+				"head": {
+					"rotation": [-180, -1.25, -180],
+					"translation": [0.5, -24.25, -1.75],
+					"scale": [1.07813, 1, 1.01172],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"fixed": {
+					"rotation": [-180, 3.5, -180],
+					"translation": [0, -8.25, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}
