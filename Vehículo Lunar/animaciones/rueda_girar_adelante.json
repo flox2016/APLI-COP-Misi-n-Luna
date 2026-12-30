@@ -1,0 +1,322 @@
+{
+  "uuid": "e284e77e-7b12-1d5e-c2eb-2a148b11a51c",
+  "name": "rueda_girar_adelante",
+  "loop": "once",
+  "override": false,
+  "length": 3.6,
+  "snapping": 10,
+  "selected": false,
+  "group_name": "",
+  "scope": 0,
+  "anim_time_update": "0.1",
+  "blend_weight": "0.5",
+  "start_delay": "0",
+  "loop_delay": "0",
+  "markers": [
+    {
+      "color": 0,
+      "time": 0,
+      "name": 0
+    }
+  ],
+  "animators": {
+    "b9a9cc90-ebe0-0df0-a30a-28a1e00e91e3": {
+      "name": "raiz_vehiculo_lunar",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "cbf05a62-efa8-51f5-b054-3b5ddb2c87a7": {
+      "name": "chasis",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "5fae5cee-3a6c-b883-fddb-39de6f33023b": {
+      "name": "plataforma_chasis",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "27f887af-858f-8e84-375a-a04c0ea44498": {
+      "name": "asiento",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "50b38ec0-87df-f29e-70d2-8acb9f3c20bf": {
+      "name": "base_asiento",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "61fcb4a2-c356-9915-9de3-ee56dfcd17a9": {
+      "name": "respaldo_asiento",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "04b1abab-9853-899d-53a1-563c1a3a5993": {
+      "name": "ruedas",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "fbd0db1f-2a69-c0fa-8652-9a759a5a59d1": {
+      "name": "rueda_1",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false,
+      "keyframes": [
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-491",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "a5c99b3e-972d-31fd-1e99-b46d1f9cad2c",
+          "time": 2.5,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "0",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "f7400a08-f51b-de4b-4244-e329969881f4",
+          "time": 0,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-0.5",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "2b8926c4-2359-2564-c3fa-0dcf81020f0d",
+          "time": 0.1,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-467.82",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "fdc8d770-edce-0177-88bd-df6097d6dccf",
+          "time": 2.4,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-529.5",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "36be2eaf-6a20-0933-2fa4-550e25191433",
+          "time": 2.6,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-548",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "e5dda675-3fdc-da3b-f180-06775261f309",
+          "time": 2.7,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-722.5",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "e864f7ba-6ecd-b8f4-be2a-7f64a652ffed",
+          "time": 3.6,
+          "color": -1,
+          "interpolation": "linear"
+        }
+      ]
+    },
+    "19881744-d3f9-1cbb-66d6-f7824fca2a9c": {
+      "name": "rueda_2",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false,
+      "keyframes": [
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-720.5",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "c714a78f-cac6-7bad-23de-23fec8d03e38",
+          "time": 3.6,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "1",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "5b9f84e3-6ef0-b842-7047-df3091efac4d",
+          "time": 0,
+          "color": -1,
+          "interpolation": "linear"
+        }
+      ]
+    },
+    "d4cfc65e-063a-1e69-6f79-00ba8ce5899e": {
+      "name": "rueda_3",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false,
+      "keyframes": [
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-722.5",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "6250e9a2-6b37-4007-c58b-b41ec0802f24",
+          "time": 3.6,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "0",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "9473aae4-acca-e4a8-4a9b-3b50927a2568",
+          "time": 0,
+          "color": -1,
+          "interpolation": "linear"
+        }
+      ]
+    },
+    "33aef935-97e5-2cc8-afa3-436b5bdf9a10": {
+      "name": "rueda_4",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false,
+      "keyframes": [
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "-723.8378",
+              "y": "0.0516",
+              "z": "0.1684"
+            }
+          ],
+          "uuid": "2b834fea-96d0-2675-2f49-efb92cd87d5b",
+          "time": 3.6,
+          "color": -1,
+          "interpolation": "linear"
+        },
+        {
+          "channel": "rotation",
+          "data_points": [
+            {
+              "x": "0",
+              "y": "0",
+              "z": "0"
+            }
+          ],
+          "uuid": "0e868ff9-5c71-5f4e-3ad4-07d1d5a731c2",
+          "time": 0,
+          "color": -1,
+          "interpolation": "linear"
+        }
+      ]
+    },
+    "3f02ab0a-f090-57d3-b672-42baed365c42": {
+      "name": "antena",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "b17cffec-c892-7052-4e5e-d2891be1a8a3": {
+      "name": "base_antena",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "345e181f-7e30-7484-3d5c-1384819ead22": {
+      "name": "palo_antena",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "4cb04786-1f12-8a48-8065-b4e96ae00569": {
+      "name": "volante",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "61a16d11-e25a-a600-b00c-571dcb82651c": {
+      "name": "volante_manejar",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "1c738958-d27e-0d94-544b-ea12c5eb8199": {
+      "name": "soporte_volante",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    },
+    "3cf4243f-4393-fe83-274a-8e59dddedda7": {
+      "name": "soporte_antena",
+      "type": "bone",
+      "rotation_global": false,
+      "quaternion_interpolation": false
+    }
+  }
+}
