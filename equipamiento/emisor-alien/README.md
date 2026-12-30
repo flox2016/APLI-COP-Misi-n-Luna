@@ -1,3 +1,3 @@
-# Regadera
+# Emisor Alienígena
 
-Sirve para transformar la Tierra de la Luna en Hierba de la luna
+Sirve para Matar a los Alienígenas de la Luna
